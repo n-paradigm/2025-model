@@ -1,0 +1,33 @@
+--- BMI<28 ---
+              precision    recall  f1-score   support
+
+           0      1.000     1.000     1.000         3
+           1      1.000     1.000     1.000        15
+
+    accuracy                          1.000        18
+   macro avg      1.000     1.000     1.000        18
+weighted avg      1.000     1.000     1.000        18
+
+
+--- 28≤BMI<35 ---
+              precision    recall  f1-score   support
+
+           0      1.000     0.367     0.537        79
+           1      0.934     1.000     0.966       706
+
+    accuracy                          0.936       785
+   macro avg      0.967     0.684     0.751       785
+weighted avg      0.941     0.936     0.923       785
+
+
+--- BMI≥35 ---
+              precision    recall  f1-score   support
+
+           0      0.971     0.971     0.971        35
+           1      0.991     0.991     0.991       112
+
+    accuracy                          0.986       147
+   macro avg      0.981     0.981     0.981       147
+weighted avg      0.986     0.986     0.986       147
+
+
